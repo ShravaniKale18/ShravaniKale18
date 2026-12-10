@@ -1,6 +1,5 @@
 <div align="center">
 
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=220&section=header&text=Shravani%20Kale&fontSize=60&fontColor=ffffff&fontAlign=50&fontAlignY=38&animation=fadeIn&desc=Aspiring%20SDE%20%7C%20Python%20%7C%20AI%2FML%20%7C%20GenAI&descSize=18&descAlignY=60" width="100%" alt="Shravani Kale"/>
 
 # ✨ Shravani Kale ✨
@@ -111,118 +110,28 @@ flowchart LR
 
 ## 🚀 Featured Projects
 
-<div align="center">
-
-<a href="https://github.com/ShravaniKale18/PDF-Notes-Assistant"><img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=ShravaniKale18&repo=PDF-Notes-Assistant&theme=tokyonight&hide_border=true&title_color=a855f7&icon_color=a855f7&bg_color=0f172a" alt="PDF Notes Assistant"/></a>
-<a href="https://github.com/ShravaniKale18/GitHub-Repository-Assistant"><img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=ShravaniKale18&repo=GitHub-Repository-Assistant&theme=tokyonight&hide_border=true&title_color=a855f7&icon_color=a855f7&bg_color=0f172a" alt="GitHub Repository Assistant"/></a>
-<a href="https://github.com/ShravaniKale18/Student_Performance_Prediction"><img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=ShravaniKale18&repo=Student_Performance_Prediction&theme=tokyonight&hide_border=true&title_color=a855f7&icon_color=a855f7&bg_color=0f172a" alt="Student Performance Prediction"/></a>
-<a href="https://github.com/ShravaniKale18/insurance-charges-prediction"><img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=ShravaniKale18&repo=insurance-charges-prediction&theme=tokyonight&hide_border=true&title_color=a855f7&icon_color=a855f7&bg_color=0f172a" alt="Insurance Charges Prediction"/></a>
-<a href="https://github.com/ShravaniKale18/Smart-Expense-Manager-System"><img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=ShravaniKale18&repo=Smart-Expense-Manager-System&theme=tokyonight&hide_border=true&title_color=a855f7&icon_color=a855f7&bg_color=0f172a" alt="Smart Expense Manager"/></a>
-<a href="https://github.com/ShravaniKale18/weather-web-app"><img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=ShravaniKale18&repo=weather-web-app&theme=tokyonight&hide_border=true&title_color=a855f7&icon_color=a855f7&bg_color=0f172a" alt="Weather Web App"/></a>
-
-</div>
-
-<details open>
-<summary><b>🛡️ PhishGuard · AI Phishing Message & URL Analyzer</b></summary>
-<br/>
-
-Analyzes suspicious messages and URLs, gives a **0–100 risk score**, spots urgency and credential-harvesting tactics, and explains them using RAG-powered security knowledge.
-
-`Python` `Streamlit` `LangChain` `FAISS` `Sentence Transformers`
-
-[🚀 Live Demo](https://phishgaurd---ai-phishing-message-analyzer-b5aw8qqdualgw83rnvkk.streamlit.app/)
-</details>
-
-<details>
-<summary><b>📚 PDF Notes Assistant · Chat with your PDFs</b></summary>
-<br/>
-
-Upload a PDF, ask questions, and get answers from the right passages. Parsing, chunking, embeddings, ChromaDB retrieval and Groq-accelerated reasoning.
-
-`Python` `Flask` `LangChain` `ChromaDB` `Hugging Face` `Groq` `PyPDF`
-
-[📂 Repository](https://github.com/ShravaniKale18/PDF-Notes-Assistant)
-</details>
-
-<details>
-<summary><b>🤖 GitHub Repository Assistant · Talk to any codebase</b></summary>
-<br/>
-
-Ingests a GitHub repo and answers natural-language questions with semantic search and context-aware code explanations.
-
-`Python` `LangChain` `Hugging Face` `ChromaDB` `Streamlit` `RAG`
-
-[📂 Repository](https://github.com/ShravaniKale18/GitHub-Repository-Assistant)
-</details>
-
-<details>
-<summary><b>🧑‍🤝‍🧑 Multi-Agent Research System · A team of AI agents</b></summary>
-<br/>
-
-Specialized agents collaborate on retrieval, analysis and synthesis, producing structured research summaries.
-
-`Python` `Streamlit` `AI Agents` `LLMs`
-
-[🚀 Live Demo](https://multi-agent-research-system-ejzkqjr7uwexjtrbxchmme.streamlit.app/)
-</details>
-
-<details>
-<summary><b>🎓 Student Performance Prediction · R² ≈ 0.96</b></summary>
-<br/>
-
-Regression-based ML app with a feature engineering pipeline and a real-time parameter tuning dashboard.
-
-`Python` `Pandas` `NumPy` `Scikit-Learn` `Streamlit`
-
-[🚀 Live Demo](https://studentperformancepredictiongit-k4imk48jsqqto8qhtbgd29.streamlit.app/) · [📂 Repository](https://github.com/ShravaniKale18/Student_Performance_Prediction)
-</details>
-
-<details>
-<summary><b>🏥 Insurance Charges Prediction</b></summary>
-<br/>
-
-Estimates medical insurance charges from demographic and lifestyle factors, with data visualization and an interactive interface.
-
-`Python` `Pandas` `Scikit-Learn` `Streamlit`
-
-[🚀 Live Demo](https://insurance-charges-prediction-c7azzbduqznk6onnhlyrol.streamlit.app/) · [📂 Repository](https://github.com/ShravaniKale18/insurance-charges-prediction)
-</details>
-
-<details>
-<summary><b>💰 Smart Expense Manager · Full-stack finance tracker</b></summary>
-<br/>
-
-Secure authentication, CRUD for income and expenses, database persistence and analytics dashboards.
-
-`Python` `Flask` `SQLite/MySQL` `HTML` `CSS` `Bootstrap`
-
-[📂 Repository](https://github.com/ShravaniKale18/Smart-Expense-Manager-System)
-</details>
-
-<details>
-<summary><b>🌦️ Weather Web App · Live weather by location</b></summary>
-<br/>
-
-Lightweight, responsive interface showing real-time weather from a third-party API.
-
-`HTML` `CSS` `JavaScript` `Weather API`
-
-[🚀 Live Demo](https://shravanikale18.github.io/weather-web-app/) · [📂 Repository](https://github.com/ShravaniKale18/weather-web-app)
-</details>
+| Project | What it does | Tech stack | Links |
+| :--- | :--- | :--- | :--- |
+| 🛡️ **PhishGuard**<br/>AI Phishing Message & URL Analyzer | Analyzes suspicious messages and URLs, gives a **0–100 risk score**, spots urgency and credential-harvesting tactics, and explains them using RAG-powered security knowledge. | `Python` `Streamlit` `LangChain` `FAISS` `Sentence Transformers` | [🚀 Live Demo](https://phishgaurd---ai-phishing-message-analyzer-b5aw8qqdualgw83rnvkk.streamlit.app/) |
+| 📚 **PDF Notes Assistant**<br/>Chat with your PDFs | Upload a PDF, ask questions, and get answers from the right passages. Parsing, chunking, embeddings, ChromaDB retrieval and Groq-accelerated reasoning. | `Python` `Flask` `LangChain` `ChromaDB` `Hugging Face` `Groq` `PyPDF` | [📂 Repository](https://github.com/ShravaniKale18/PDF-Notes-Assistant) |
+| 🤖 **GitHub Repository Assistant**<br/>Talk to any codebase | Ingests a GitHub repo and answers natural-language questions with semantic search and context-aware code explanations. | `Python` `LangChain` `Hugging Face` `ChromaDB` `Streamlit` `RAG` | [📂 Repository](https://github.com/ShravaniKale18/GitHub-Repository-Assistant) |
+| 🧑‍🤝‍🧑 **Multi-Agent Research System**<br/>A team of AI agents | Specialized agents collaborate on retrieval, analysis and synthesis, producing structured research summaries. | `Python` `Streamlit` `AI Agents` `LLMs` | [🚀 Live Demo](https://multi-agent-research-system-ejzkqjr7uwexjtrbxchmme.streamlit.app/) |
+| 🎓 **Student Performance Prediction**<br/>R² ≈ 0.96 | Regression-based ML app with a feature engineering pipeline and a real-time parameter tuning dashboard. | `Python` `Pandas` `NumPy` `Scikit-Learn` `Streamlit` | [🚀 Live Demo](https://studentperformancepredictiongit-k4imk48jsqqto8qhtbgd29.streamlit.app/) · [📂 Repository](https://github.com/ShravaniKale18/Student_Performance_Prediction) |
+| 🏥 **Insurance Charges Prediction** | Estimates medical insurance charges from demographic and lifestyle factors, with data visualization and an interactive interface. | `Python` `Pandas` `Scikit-Learn` `Streamlit` | [🚀 Live Demo](https://insurance-charges-prediction-c7azzbduqznk6onnhlyrol.streamlit.app/) · [📂 Repository](https://github.com/ShravaniKale18/insurance-charges-prediction) |
+| 💰 **Smart Expense Manager**<br/>Full-stack finance tracker | Secure authentication, CRUD for income and expenses, database persistence and analytics dashboards. | `Python` `Flask` `SQLite/MySQL` `HTML` `CSS` `Bootstrap` | [📂 Repository](https://github.com/ShravaniKale18/Smart-Expense-Manager-System) |
+| 🌦️ **Weather Web App**<br/>Live weather by location | Lightweight, responsive interface showing real-time weather from a third-party API. | `HTML` `CSS` `JavaScript` `Weather API` | [🚀 Live Demo](https://shravanikale18.github.io/weather-web-app/) · [📂 Repository](https://github.com/ShravaniKale18/weather-web-app) |
 
 ---
 
 ## 🗺️ My Journey
 
-```mermaid
-timeline
-    title Learning & Building Timeline
-    2025 : ML with AI (Top Performer) · Internshala & IITM Pravartak
-    2026 Jun-Jul : Frontend Development Virtual Internship · CodeAlpha
-    2026 Jul : AI & ML Internship · Codomax Digital Solutions
-    2026 Aug : Data Analytics with AI Internship · AICTE · IBM SkillsBuild · BharatCares
-    2026 Sep : Building LLM Applications With Prompt Engineering · NVIDIA
-```
+| When | Milestone |
+| :--- | :--- |
+| **2025** | ML with AI (Top Performer) · Internshala & IITM Pravartak |
+| **2026 Jun–Jul** | Frontend Development Virtual Internship · CodeAlpha |
+| **2026 Jul** | AI & ML Internship · Codomax Digital Solutions |
+| **2026 Aug** | Data Analytics with AI Internship · AICTE · IBM SkillsBuild · BharatCares |
+| **2026 Sep** | Building LLM Applications With Prompt Engineering · NVIDIA |
 
 ### 🏆 Achievements
 
@@ -235,20 +144,16 @@ timeline
 
 ---
 
-## ⚡ Recent GitHub Activity
-
-<!-- Auto-updated every 6 hours by .github/workflows/update-activity.yml -->
-<!--START_SECTION:activity-->
-<!--END_SECTION:activity-->
-
----
-
 ## 📈 Live Stats
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api/?username=ShravaniKale18&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&title_color=a855f7&text_color=cbd5e1&icon_color=a855f7&bg_color=0f172a" alt="GitHub stats"/>
-<img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=ShravaniKale18&layout=compact&theme=tokyonight&hide_border=true&card_width=400&title_color=a855f7&text_color=cbd5e1&bg_color=0f172a" alt="Top languages"/>
+<a href="https://github.com/ShravaniKale18">
+  <img height="170" src="https://github-readme-stats.vercel.app/api/?username=ShravaniKale18&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&title_color=a855f7&text_color=cbd5e1&icon_color=a855f7&bg_color=0f172a" alt="GitHub stats"/>
+</a>
+<a href="https://github.com/ShravaniKale18">
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShravaniKale18&layout=compact&theme=tokyonight&hide_border=true&card_width=400&title_color=a855f7&text_color=cbd5e1&bg_color=0f172a" alt="Top languages"/>
+</a>
 
 <br/><br/>
 
@@ -285,12 +190,6 @@ timeline
 ---
 
 ## 🎲 Fun Corner
-
-<div align="center">
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random dev quote"/>
-
-</div>
 
 ```text
 while alive:
