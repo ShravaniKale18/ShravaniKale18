@@ -148,16 +148,12 @@ flowchart LR
 
 <div align="center">
 
-<a href="https://github.com/ShravaniKale18">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/?username=ShravaniKale18&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&title_color=a855f7&text_color=cbd5e1&icon_color=a855f7&bg_color=0f172a" alt="GitHub stats"/>
-</a>
-<a href="https://github.com/ShravaniKale18">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShravaniKale18&layout=compact&theme=tokyonight&hide_border=true&card_width=400&title_color=a855f7&text_color=cbd5e1&bg_color=0f172a" alt="Top languages"/>
-</a>
+<img height="190" src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats"/>
+<img height="190" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Top languages"/>
 
 <br/><br/>
 
-<img width="90%" src="https://streak-stats.demolab.com/?user=ShravaniKale18&theme=tokyonight&hide_border=true&background=0F172A&ring=A855F7&fire=A855F7&currStreakLabel=A855F7&v=2" alt="GitHub streak"/>
+<img width="90%" src="https://streak-stats.demolab.com/?user=ShravaniKale18&theme=tokyonight&hide_border=true&background=0F172A&ring=A855F7&fire=A855F7&currStreakLabel=A855F7&v=3" alt="GitHub streak"/>
 
 <br/><br/>
 
