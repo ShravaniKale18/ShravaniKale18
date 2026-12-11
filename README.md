@@ -157,7 +157,7 @@ flowchart LR
 
 <br/><br/>
 
-<img width="90%" src="https://streak-stats.demolab.com/?user=ShravaniKale18&theme=tokyonight&hide_border=true&background=0F172A&ring=A855F7&fire=A855F7&currStreakLabel=A855F7" alt="GitHub streak"/>
+<img width="90%" src="https://streak-stats.demolab.com/?user=ShravaniKale18&theme=tokyonight&hide_border=true&background=0F172A&ring=A855F7&fire=A855F7&currStreakLabel=A855F7&v=2" alt="GitHub streak"/>
 
 <br/><br/>
 
