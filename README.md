@@ -148,8 +148,16 @@ flowchart LR
 
 <div align="center">
 
-<img height="190" src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats"/>
-<img height="190" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Top languages"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/signal-field-compact-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="./profile/signal-field-compact-light.svg"/>
+  <img src="./profile/signal-field-compact-dark.svg" alt="GitHub stats"/>
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/language-composition-compact-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="./profile/language-composition-compact-light.svg"/>
+  <img src="./profile/language-composition-compact-dark.svg" alt="Top languages"/>
+</picture>
 
 <br/><br/>
 
